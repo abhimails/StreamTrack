@@ -1,0 +1,6 @@
+{
+  "name": "StreamTrack India",
+  "description": "A one-stop portal for Indian cinephiles to track watched films, rate & review, discover OTT releases across platforms, and get AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
